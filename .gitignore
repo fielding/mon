@@ -1,0 +1,7 @@
+.zig-cache/
+zig-out/
+*.db
+.tix/
+.box/
+.vent/
+.DS_Store
